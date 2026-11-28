@@ -216,6 +216,9 @@ Tools for BGP, TLS fingerprinting, CT logs, and network-level pivoting.
 ## Dark Web & Leak Monitoring
 Some free, OSINT-safe resources exist for monitoring leaked data and Tor infrastructure.
 
+- **AdverseMonitor by TERAPRIME** — https://adversemonitor.com/scan  
+  Free domain lookup for mentions in collected ransomware and data-breach claims.
+
 - **dark.fail** — https://dark.fail  
   Tor service status and verified links.
 
