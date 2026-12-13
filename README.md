@@ -182,6 +182,9 @@ Useful for identity research, infrastructure mapping, and investigations.
 - **Epieos** — https://epieos.com  
   Email and account OSINT lookup.
 
+- **UserSearch** - https://usersearch.com/
+  Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
+
 - **Have I Been Pwned** — https://haveibeenpwned.com  
   Breach exposure lookup.
 
